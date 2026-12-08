@@ -13,7 +13,7 @@ docker compose up -d --wait
 mvn spring-boot:run
 ```
 
-另开终端，创建记录并读取最近 50 条有效记录。
+打开 http://localhost:8080/ 即可新增和查看实验记录。也可以另开终端，通过接口创建记录并读取最近 50 条有效记录。
 
 ```bash
 curl -i -X POST http://localhost:8080/api/notes \

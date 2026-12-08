@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>实验记录本</title>
+  <link rel="stylesheet" href="notes.css">
+  <script defer src="notes.js"></script>
+</head>
+<body>
+  <main>
+    <header><i aria-hidden="true"></i><h1>实验记录本</h1></header>
+    <form id="composer">
+      <label for="title">实验标题</label>
+      <div class="entry">
+        <input id="title" required maxlength="120" autocomplete="off" placeholder="输入本次实验的标题">
+        <button id="save">新增记录</button>
+      </div>
+      <p id="feedback" role="status"></p>
+    </form>
+    <section aria-labelledby="recent">
+      <div class="heading"><div><h2 id="recent">最近记录</h2><small>按创建时间倒序展示，最多 50 条</small></div>
+        <button type="button" class="secondary" id="refresh">刷新</button></div>
+      <p id="state" role="status"></p>
+      <ol id="notes"></ol>
+    </section>
+  </main>
+</body>
+</html>
